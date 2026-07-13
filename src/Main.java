@@ -17,7 +17,7 @@ public class Main {
 
         //q3
 
-        for (int c = 1; c <= 17; c = c + 2){
+        for (int c = 0; c <= 17; c = c + 2){
             System.out.println(c);
         }
 
